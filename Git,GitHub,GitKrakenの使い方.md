@@ -10,7 +10,8 @@ commitをGitHubのリモートリポジトリにpush
 
 * Unstaged Filesに変更したファイルの一覧が表示される
 
-* インデックスにaddしたいファイルにカーソルを当ててStage Fileをクリック （全てのファイルを一括でaddしたいなら上にあるStage all changesをクリック）
+* インデックスにaddしたいファイルにカーソルを当ててStage Fileをクリック
+（全てのファイルを一括でaddしたいなら上にあるStage all changesをクリック）
 
 ## 2. commitメッセージを記述してローカルリポジトリにcommit
 
