@@ -2,6 +2,7 @@
 1. 変更したファイルの中からcommitしたいファイルをインデックスにadd  
 2. commitメッセージを記述してローカルリポジトリにcommit  
 3. commitをGitHubのリモートリポジトリにpush
+<br>
 
 # 使い方
 ## 1. 変更したファイルの中からcommitしたいファイルをインデックスにadd
@@ -12,7 +13,7 @@
 
 * インデックスにaddしたいファイルにカーソルを当ててStage Fileをクリック  
 全てのファイルを一括でaddしたいなら上にあるStage all changesをクリック
-
+<br>
 
 ## 2. commitメッセージを記述してローカルリポジトリにcommit
 
@@ -24,7 +25,7 @@
 
 * commitメッセージを記述したら下のCommit changesをクリック  
 commitを一つ前のcommitに含めたい時はAmendのチェックボックスをチェックしてからcommitする
-
+<br>
 
 ## 3. commitをGitHubのリモートリポジトリにpush
 
@@ -32,10 +33,9 @@ commitを一つ前のcommitに含めたい時はAmendのチェックボックス
 
 * リモートリポジトリにpushしたいファイルを全てcommitしたらpushをクリック
 <br>
-<br>
-  
+
 <img width="1083" alt="Sarada1101_student_dontneed_shop__学生がいらなくなったものを販売するサイト" src="https://user-images.githubusercontent.com/46714670/81908512-492ddf00-9604-11ea-9072-1b3005ca2fa4.png">
-  
-  
+<br>
+
 <img width="1080" alt="Commits_·_Sarada1101_student_dontneed_shop_と_01_データベース設計書_と_Simplenote" src="https://user-images.githubusercontent.com/46714670/81908797-acb80c80-9604-11ea-9b23-ddf20c532605.png">
 
