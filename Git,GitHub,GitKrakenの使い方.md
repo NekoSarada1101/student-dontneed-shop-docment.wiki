@@ -3,7 +3,7 @@
 2. commitメッセージを記述してローカルリポジトリにcommit  
 3. commitをGitHubのリモートリポジトリにpush
 
-![](https://kray.jp/blog/git-why-explanation/attachment/git_why02/)
+![git_image](https://kray.jp/blog/git-why-explanation/attachment/git_why02/)
 <br>
 
 # 使い方
