@@ -2,6 +2,8 @@
 1. 変更したファイルの中からcommitしたいファイルをインデックスにadd  
 2. commitメッセージを記述してローカルリポジトリにcommit  
 3. commitをGitHubのリモートリポジトリにpush
+
+![](https://kray.jp/blog/git-why-explanation/attachment/git_why02/)
 <br>
 
 # 使い方
