@@ -7,7 +7,7 @@
 # 使い方
 ## 1. 変更したファイルの中からcommitしたいファイルをインデックスにadd
 
-![git add](git@github.com:Sarada1101/student_dontneed/wiki/images/git_add.png)
+![git add](git@github.com:Sarada1101/student_dontneed_shop/wiki/images/git_add.png)
 
 * Unstaged Filesに変更したファイルの一覧が表示される
 
