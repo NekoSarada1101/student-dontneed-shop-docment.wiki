@@ -15,5 +15,11 @@ commitをGitHubのリモートリポジトリにpush
 
 ## 2. commitメッセージを記述してローカルリポジトリにcommit
 
+<img width="1239" alt="GitKraken" src="https://user-images.githubusercontent.com/46714670/81907043-24386c80-9602-11ea-87db-5a564ad32dba.png">
 
+* Staged Filesにaddしたファイルの一覧が表示される
+
+* commitしたいファイルを全てaddしたらcommitメッセージを記述する
+
+* commitメッセージを記述したら下のCommit changesをクリック
 
