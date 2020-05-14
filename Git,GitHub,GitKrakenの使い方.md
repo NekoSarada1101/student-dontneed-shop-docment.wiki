@@ -14,6 +14,7 @@ commitをGitHubのリモートリポジトリにpush
 
 全てのファイルを一括でaddしたいなら上にあるStage all changesをクリック
 
+
 ## 2. commitメッセージを記述してローカルリポジトリにcommit
 
 <img width="1239" alt="GitKraken" src="https://user-images.githubusercontent.com/46714670/81907043-24386c80-9602-11ea-87db-5a564ad32dba.png">
@@ -24,7 +25,8 @@ commitをGitHubのリモートリポジトリにpush
 
 * commitメッセージを記述したら下のCommit changesをクリック
 
-commitを一つ前のcommit煮含めたい時はAmendのチェックボックスをチェックしてからcommitする
+commitを一つ前のcommitに含めたい時はAmendのチェックボックスをチェックしてからcommitする
+
 
 ## 3. commitをリモートリポジトリにpush
 
@@ -32,7 +34,9 @@ commitを一つ前のcommit煮含めたい時はAmendのチェックボックス
 
 * リモートリポジトリにpushしたいファイルを全てcommitしたらpushをクリック
 
+
 <img width="1083" alt="Sarada1101_student_dontneed_shop__学生がいらなくなったものを販売するサイト" src="https://user-images.githubusercontent.com/46714670/81908512-492ddf00-9604-11ea-9072-1b3005ca2fa4.png">
+
 
 <img width="1080" alt="Commits_·_Sarada1101_student_dontneed_shop_と_01_データベース設計書_と_Simplenote" src="https://user-images.githubusercontent.com/46714670/81908797-acb80c80-9604-11ea-9b23-ddf20c532605.png">
 
