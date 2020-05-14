@@ -7,7 +7,7 @@
 # 使い方
 ## 1. 変更したファイルの中からcommitしたいファイルをインデックスにadd
 
-![git add](git@github.com:Sarada1101/student_dontneed_shop/wiki/images/git_add.png)
+![git add](https://github.com/Sarada1101/student_dontneed_shop/wiki/images/git_add.png)
 
 * Unstaged Filesに変更したファイルの一覧が表示される
 
@@ -17,7 +17,7 @@
 
 ## 2. commitメッセージを記述してローカルリポジトリにcommit
 
-![git commit](git@github.com:Sarada1101/student_dontneed/wiki/images/git_commit.png)
+![git commit](https://github.com/Sarada1101/student_dontneed_shop/wiki/images/git_commit.png)
 
 * Staged Filesにaddしたファイルの一覧が表示される
 
@@ -29,12 +29,12 @@ commitを一つ前のcommitに含めたい時はAmendのチェックボックス
 
 ## 3. commitをGitHubのリモートリポジトリにpush
 
-![git push](git@github.com:Sarada1101/student_dontneed/wiki/images/git_push.png)
+![git push](https://github.com/Sarada1101/student_dontneed_shop/wiki/images/git_push.png)
 
 * リモートリポジトリにpushしたいファイルを全てcommitしたらpushをクリック
 <br>
 
-![github commit](git@github.com:Sarada1101/student_dontneed/wiki/images/github_commit.png)
+![github commit](https://github.com/Sarada1101/student_dontneed_shop/wiki/images/github_commit.png)
 <br>
 
-![github commit view](git@github.com:Sarada1101/student_dontneed/wiki/images/github_commit_view.png)
+![github commit view](https://github.com/Sarada1101/student_dontneed_shop/wiki/images/github_commit_view.png)
