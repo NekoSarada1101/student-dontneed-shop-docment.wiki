@@ -1,3 +1,9 @@
+# 用語
+この辺を身とけばいいと思います。  
+[【イラストで覚える】初心者のためのGitとGitHub用語集](https://zukulog098r.com/git/)
+
+[【Git】オレならこう説明する！Git初心者への用語説明](https://qiita.com/nnahito/items/e546b27f73e7be131d4e)
+
 # 大まかな流れ
 1. 変更したファイルの中からcommitしたいファイルをインデックスにadd  
 2. commitメッセージを記述してローカルリポジトリにcommit  
