@@ -3,8 +3,12 @@
 commitメッセージを記述してローカルリポジトリにcommit
 commitをGitHubのリモートリポジトリにpush
 
-![GitKraken_git add](https://drive.google.com/open?id=1EakVlr_CB3uastJzOI7XORv2XLrAP1vn)
+# 使い方
+①変更したファイルの中からcommitしたいファイルをインデックスにadd
 
-![Uploading git_add.png…]()
+<img width="1238" alt="スクリーンショット_2020-05-14_16_15_13" src="https://user-images.githubusercontent.com/46714670/81905860-49c47680-9600-11ea-8d4a-d21ea64638c0.png">
 
-<img width="1238" alt="git_add" src="https://user-images.githubusercontent.com/46714670/81904941-faca1180-95fe-11ea-9426-a57c38f1fb46.png">
+Unstaged Filesに変更したファイルの一覧が表示される
+インデックスにaddしたいファイルにカーソルを当ててStage Fileをクリック
+（全てのファイルを一括でaddしたいなら上にあるStage all changesをクリック）
+
