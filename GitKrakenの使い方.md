@@ -14,10 +14,12 @@
 
 ![git add](https://github.com/Sarada1101/student_dontneed_shop/wiki/images/git_add.png)
 
-* Unstaged Filesに変更したファイルの一覧が表示される
+* commit一覧の一番上の行（//WIPと表示されているところ）をクリックすると右側のUnstaged Filesに変更したファイルの一覧が表示される
 
 * インデックスにaddしたいファイルにカーソルを当ててStage Fileをクリック  
 全てのファイルを一括でaddしたいなら上にあるStage all changesをクリック
+
+* unstaged Filesに表示されるのはstudent_dontneed_shopフォルダ以下の場所で行った変更のみ。他のフォルダで行った作業は表示されないので注意
 <br>
 
 ## 2. commitメッセージを記述してローカルリポジトリにcommit
